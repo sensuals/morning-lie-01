@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "Tomorrow I'll be a morning person, I tell myself while "
-    "hitting snooze with my eyes still closed."
+    "I can still catch the 7:12 if I skip breakfast, I tell "
+    "myself at 7:09, holding one shoe."
 )
 
 
